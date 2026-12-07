@@ -1,0 +1,25 @@
+:root {
+  color-scheme: light dark;
+  background: #f5f8f6;
+  color: #162920;
+  font: 112.5%/1.6 system-ui, sans-serif;
+}
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 2rem clamp(1rem, 5vw, 2.5rem) 3rem;
+}
+
+h1, h2 {
+  line-height: 1.2;
+  color: #14594a;
+}
+
+h2 { margin-top: 1.7em; }
+a { color: #12584b; text-underline-offset: .15em; }
+
+@media (prefers-color-scheme: dark) {
+  :root { background: #162920; color: #f5f8f6; }
+  h1, h2, a { color: #b3e4d0; }
+}
